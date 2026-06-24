@@ -1,0 +1,20 @@
+// Place your key bindings in this file to override the defaults
+[
+    // Pressing Ctrl+J when terminal isn't visible opens it and focuses it directly
+    {
+        "key": "ctrl+j",
+        "command": "workbench.action.terminal.toggleTerminal",
+        "when": "!terminalFocus",
+    },
+    // Pressing Ctrl+J when terminal IS focused hides the whole panel instantly
+    {
+        "key": "ctrl+j",
+        "command": "workbench.action.terminal.toggleTerminal",
+        "when": "terminalFocus",
+    },
+    {
+        "key": "alt+p",
+        "command": "workbench.action.openRecent",
+        "when": "!inQuickOpen"
+    }
+]

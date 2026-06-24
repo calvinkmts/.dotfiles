@@ -1,0 +1,22 @@
+{
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "workbench.iconTheme": "catppuccin-mocha",
+    "workbench.sideBar.location": "right",
+    "workbench.editor.showTabs": "none",
+    "editor.formatOnSave": true,
+    "python.analysis.typeCheckingMode": "standard",
+    "chat.tools.urls.autoApprove": {
+        "https://code.visualstudio.com": true,
+        "https://github.com/microsoft/vscode/wiki/*": true,
+        "https://github.com": {
+            "approveRequest": false,
+            "approveResponse": true
+        }
+    },
+    // Ensures that when the panel opens, it takes up a large portion of screen estate
+    "workbench.panel.opensMaximized": "always",
+    // Never reopen the last files/folders when launching a new VS Code window
+    "window.restoreWindows": "none",
+    // Prevent files from reopening automatically if you open a blank window
+    "workbench.startupEditor": "none"
+}
